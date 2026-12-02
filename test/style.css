@@ -1,0 +1,105 @@
+:root {
+  --bg: #f6f5f3;
+  --ink: #1c1c1c;
+  --line: #d6d3cd;
+  --accent: #2f6f4f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Bananaslip Plus", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+header {
+  background: #ffffff;
+  border-bottom: 1px solid var(--line);
+  padding: 16px;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.tab {
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  padding: 8px 10px;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.tab.active {
+  border-bottom-color: var(--accent);
+  font-weight: 700;
+}
+
+.toolbar {
+  display: flex;
+  gap: 8px;
+}
+
+#url {
+  flex: 1;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: none;
+  padding: 10px 4px;
+  font-size: 15px;
+  color: var(--ink);
+}
+
+#url:focus {
+  outline: none;
+  border-bottom-color: var(--accent);
+}
+
+button {
+  border: 1px solid var(--line);
+  background: #ffffff;
+  color: var(--ink);
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+section {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+h2 {
+  font-size: 18px;
+  margin: 0 0 12px;
+}
+
+.item {
+  display: block;
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+  padding: 10px 2px;
+  word-break: break-all;
+}
+
+.item:hover {
+  border-bottom-color: var(--accent);
+}
