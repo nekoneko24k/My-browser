@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Browser</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="tabs" id="tabs"></div>
+
+  <div class="toolbar">
+    <input id="url" type="text" placeholder="URLまたは検索語を入力" autocomplete="off">
+    <button id="go" class="primary">検索</button>
+  </div>
+</header>
+
+<section class="bookmarks">
+  <h2>ブックマーク</h2>
+  <div id="bookmark-list"></div>
+</section>
+
+<section class="history">
+  <h2>履歴</h2>
+  <div id="history-list"></div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
